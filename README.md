@@ -64,11 +64,11 @@ Live Shopify stores I've recently developed for, across the US and Latin America
 
 | Store | Industry | Market |
 |---|---|---|
-| [**CB's Nuts**](https://www.cbsnuts.com/) | Organic peanut butter & roasted nuts, family-owned since 2006 | 🇺🇸 USA |
-| [**Hairebel**](https://hairebel.com/) | Hair extensions & accessories | 🌎 International |
-| [**iEnergy**](https://ienergy.com.co/) | Wellness & superfood supplements | 🇨🇴 Colombia |
-| [**Overstock Cellars**](https://overstockcellars.com/) | Discounted wine from importer closeouts | 🇺🇸 USA |
-| [**THIRTY1**](https://thirty1jewelry.com/) | Luxury fine jewelry & watches | 🇺🇸 USA |
+| [**CB's Nuts**](https://www.cbsnuts.com/) | Organic peanut butter & roasted nuts, family-owned since 2006 | USA |
+| [**Hairebel**](https://hairebel.com/) | Hair extensions & accessories | International |
+| [**iEnergy**](https://ienergy.com.co/) | Wellness & superfood supplements | Colombia |
+| [**Overstock Cellars**](https://overstockcellars.com/) | Discounted wine from importer closeouts | USA |
+| [**THIRTY1**](https://thirty1jewelry.com/) | Luxury fine jewelry & watches | USA |
 
 <sub>Shopify theme development with Liquid, JavaScript and CSS.</sub>
 
