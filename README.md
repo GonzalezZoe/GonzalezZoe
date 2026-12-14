@@ -13,7 +13,7 @@
 I'm a **Software Developer** who builds fast, good-looking storefronts and the tools around them. My background mixes code and design: I'm also a photographer, so I care about the details people actually see.
 
 - 💼 **Shopify Developer at FancyLab**: custom themes, sections and storefront features for e-commerce brands
-- 🚀 **Building [Monori](#-featured-projects)**: a growth-intelligence SaaS that turns analytics and AI into plain-language insights
+- 🚀 **Building [Monori](#-featured-projects)**: a growth-intelligence SaaS 
 - 🎓 Studying **Computer Science** (Licenciatura en Informática) at Universidad Nacional de Hurlingham
 - 🌱 Currently leveling up in **Next.js, SSR, headless commerce and web performance**
 - 🤖 I like automating the boring stuff: scrapers, bots and AI-agent pipelines
@@ -62,7 +62,7 @@ I'm a **Software Developer** who builds fast, good-looking storefronts and the t
 
 | Project | What it is | Built with |
 |---|---|---|
-| **Monori** 🔒 | Growth-intelligence SaaS: real analytics and AI, explained simply for non-marketers. *In progress.* | Next.js · TypeScript · AI |
+| **Monori** 🔒 | Growth-intelligence SaaS: *In progress.* | Next.js · TypeScript · AI |
 | [**lummi-store**](https://github.com/GonzalezZoe/lummi-store) | Storefront project on the Next.js App Router | Next.js · TypeScript |
 | [**Notif-Bot**](https://github.com/GonzalezZoe/Notif-Bot) | Bot that checks a freelance marketplace every 15 minutes with a headless browser and sends alerts for new jobs | Node.js · Playwright · GitHub Actions |
 | [**API-Challenge**](https://github.com/GonzalezZoe/API-Challenge) | Front-end technical challenge for EGO Design: pages driven by an external API | Next.js · React · Sass |
