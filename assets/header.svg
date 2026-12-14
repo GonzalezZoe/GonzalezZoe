@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Zoe Gonzalez — Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1412"/>
+      <stop offset="0.6" stop-color="#2A1E1A"/>
+      <stop offset="1" stop-color="#3B2A24"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F3E9DC"/>
+      <stop offset="0.55" stop-color="#D9C3A5"/>
+      <stop offset="1" stop-color="#C8956A"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="332" y2="0">
+      <stop offset="0" stop-color="#C8956A"/>
+      <stop offset="1" stop-color="#D08C7E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D08C7E" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#D08C7E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C8956A" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#C8956A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#D9C3A5" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="22"/></clipPath>
+    <style>
+      .float1 { animation: f1 9s ease-in-out infinite; }
+      .float2 { animation: f2 11s ease-in-out infinite; }
+      .blink  { animation: blink 1.1s steps(1) infinite; }
+      .fade   { opacity: 0; animation: in 1s ease-out .2s forwards; }
+      .fade2  { opacity: 0; animation: in 1s ease-out .7s forwards; }
+      .fade3  { opacity: 0; animation: in 1s ease-out 1.2s forwards; }
+      .draw   { stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw 1.4s ease-out .5s forwards; }
+      @keyframes f1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-40px,18px); } }
+      @keyframes f2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(36px,-16px); } }
+      @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes in { to { opacity: 1; } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <circle class="float1" cx="980" cy="70" r="230" fill="url(#glow1)"/>
+    <circle class="float2" cx="760" cy="300" r="200" fill="url(#glow2)"/>
+
+    <!-- decorative code window -->
+    <g transform="translate(800,78)" class="fade3">
+      <rect width="330" height="168" rx="14" fill="#1A1412" fill-opacity="0.75" stroke="#D9C3A5" stroke-opacity="0.18"/>
+      <circle cx="22" cy="20" r="5" fill="#D08C7E"/>
+      <circle cx="40" cy="20" r="5" fill="#C8956A"/>
+      <circle cx="58" cy="20" r="5" fill="#D9C3A5"/>
+      <text class="mono" x="22" y="62" font-size="15" fill="#D08C7E">const<tspan fill="#F3E9DC"> zoe </tspan><tspan fill="#D9C3A5">= {</tspan></text>
+      <text class="mono" x="42" y="88" font-size="15" fill="#C8956A">role<tspan fill="#D9C3A5">: </tspan><tspan fill="#F3E9DC">'Software Dev'</tspan><tspan fill="#D9C3A5">,</tspan></text>
+      <text class="mono" x="42" y="112" font-size="15" fill="#C8956A">stack<tspan fill="#D9C3A5">: [</tspan><tspan fill="#F3E9DC">'Shopify'</tspan><tspan fill="#D9C3A5">, </tspan><tspan fill="#F3E9DC">'React'</tspan><tspan fill="#D9C3A5">],</tspan></text>
+      <text class="mono" x="42" y="136" font-size="15" fill="#C8956A">based<tspan fill="#D9C3A5">: </tspan><tspan fill="#F3E9DC">'Argentina'</tspan></text>
+      <text class="mono" x="22" y="158" font-size="15" fill="#D9C3A5">};<tspan class="blink" fill="#D08C7E"> ▍</tspan></text>
+    </g>
+
+    <!-- main copy -->
+    <text class="mono fade" x="72" y="104" font-size="18" letter-spacing="3" fill="#D08C7E">HI, I'M</text>
+    <text class="fade" x="68" y="172" font-size="68" font-weight="700" letter-spacing="-1" fill="url(#name)">Zoe Gonzalez</text>
+    <path class="draw" d="M72 196 H332" stroke="url(#line)" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <text class="fade2" x="72" y="236" font-size="26" font-weight="600" fill="#F3E9DC">Software Developer</text>
+    <text class="mono fade3" x="72" y="270" font-size="16" fill="#D9C3A5" fill-opacity="0.85">Shopify · React / Next.js · TypeScript · Automation</text>
+  </g>
+</svg>
