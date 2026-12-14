@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#3B2A24"/>
+      <stop offset="0.5" stop-color="#C8956A"/>
+      <stop offset="1" stop-color="#D08C7E"/>
+    </linearGradient>
+    <style>
+      .wave { animation: m 8s ease-in-out infinite alternate; }
+      @keyframes m { from { transform: translateX(0); } to { transform: translateX(-60px); } }
+      text { font-family: 'JetBrains Mono', Consolas, 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <path class="wave" d="M0 40 C 150 10, 300 70, 450 40 S 750 10, 900 40 S 1200 70, 1320 40" stroke="url(#w)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <text x="600" y="78" text-anchor="middle" font-size="15" fill="#C8956A">// thanks for stopping by ✦</text>
+</svg>
