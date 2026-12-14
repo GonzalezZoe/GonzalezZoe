@@ -58,17 +58,30 @@ I'm a **Software Developer** who builds fast, good-looking storefronts and the t
   <img src="https://img.shields.io/badge/Claude%20Code-C8956A?style=flat-square&logo=anthropic&logoColor=1A1412"/>
 </p>
 
+## ✦ Recent client work
+
+Live Shopify stores I've recently developed for, across the US and Latin America:
+
+| Store | Industry | Market |
+|---|---|---|
+| [**CB's Nuts**](https://www.cbsnuts.com/) | Organic peanut butter & roasted nuts, family-owned since 2006 | 🇺🇸 USA |
+| [**Hairebel**](https://hairebel.com/) | Hair extensions & accessories | 🌎 International |
+| [**iEnergy**](https://ienergy.com.co/) | Wellness & superfood supplements | 🇨🇴 Colombia |
+| [**Overstock Cellars**](https://overstockcellars.com/) | Discounted wine from importer closeouts | 🇺🇸 USA |
+| [**THIRTY1**](https://thirty1jewelry.com/) | Luxury fine jewelry & watches | 🇺🇸 USA |
+
+<sub>Shopify theme development with Liquid, JavaScript and CSS.</sub>
+
 ## ✦ Featured projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| **Monori** 🔒 | Growth-intelligence SaaS: *In progress.* | Next.js · TypeScript · AI |
+| **Monori** 🔒 | Growth-intelligence SaaS: real analytics and AI, explained simply for non-marketers. *In progress.* | Next.js · TypeScript · AI |
 | [**lummi-store**](https://github.com/GonzalezZoe/lummi-store) | Storefront project on the Next.js App Router | Next.js · TypeScript |
 | [**Notif-Bot**](https://github.com/GonzalezZoe/Notif-Bot) | Bot that checks a freelance marketplace every 15 minutes with a headless browser and sends alerts for new jobs | Node.js · Playwright · GitHub Actions |
 | [**API-Challenge**](https://github.com/GonzalezZoe/API-Challenge) | Front-end technical challenge for EGO Design: pages driven by an external API | Next.js · React · Sass |
-| **Client work** 🔒 | Custom Shopify and Tiendanube themes, sections built from Figma, site search and storefront features | Liquid · JS · Shopify |
 
-<sub>🔒 Private repositories (client or in-progress work). Happy to walk through them in an interview.</sub>
+<sub>🔒 Private repository (in progress). Happy to walk through it in an interview.</sub>
 
 ## ✦ How I work
 
