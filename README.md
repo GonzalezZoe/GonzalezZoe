@@ -12,11 +12,11 @@
 
 I'm a **Software Developer** who builds fast, good-looking storefronts and the tools around them. My background mixes code and design: I'm also a great enthusiast of ux/ui design, so I care about the details people actually see.
 
-- 💼 **Shopify Developer at FancyLab**: custom themes, sections and storefront features for e-commerce brands
-- 🚀 **Building [Monori](#-featured-projects)**: a growth-intelligence SaaS 
-- 🎓 Studying **Computer Science** (Licenciatura en Informática) at Universidad Nacional de Hurlingham
-- 🌱 Currently leveling up in **Next.js, SSR, headless commerce and web performance**
-- 🤖 I like automating the boring stuff: scrapers, bots and AI-agent pipelines
+- **Shopify Developer at FancyLab**: custom themes, sections and storefront features for e-commerce brands
+- **Building [Monori](#-featured-projects)**: a growth-intelligence SaaS 
+- Studying **Computer Science** (Licenciatura en Informática) at Universidad Nacional de Hurlingham
+- Currently leveling up in **Next.js, SSR, headless commerce and web performance**
+- I like automating the boring stuff: scrapers, bots and AI-agent pipelines
 
 ## ✦ Tech stack
 
